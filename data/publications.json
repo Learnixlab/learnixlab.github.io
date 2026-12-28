@@ -223,5 +223,35 @@
   "featured": true,
   "published": true,
   "updatedAt": 1795265892848
+ },
+ {
+  "id": "d1798460487727",
+  "createdAt": 1798460487727,
+  "title": "An Attention-Enhanced EfficientNet-B4 Framework with Explainable AI for Robust Jute Pest Classification in Precision Agriculture",
+  "authors": "Jonayed Al-Faruk, Md Rifat Hossen, Sakiba Sarkar, Joyonta Das, Md Shahabuddin Saju, Ozifatun Jannat Akhi",
+  "journal": "Preprint",
+  "type": "Journal Article",
+  "year": 2026,
+  "doi": "https://doi.org/10.21203/rs.3.rs-11689832/v1",
+  "pdf": "",
+  "link": "",
+  "featured": false,
+  "published": true,
+  "updatedAt": 1798460487727
+ },
+ {
+  "id": "d1798460569145",
+  "createdAt": 1798460569145,
+  "title": "EpiST-Former: A Meteorological Gated Attention Framework for Multi- Horizon Dengue Outbreak Forecasting and Resource Allocation Support in Bangladesh",
+  "authors": "Md Mosharrof Hossain, Md Rifat Hossen, Shahreer Islam Sayem, Ozifatun jannat Akhi, Jonayed Al-Faruk",
+  "journal": "Preprint",
+  "type": "Journal Article",
+  "year": 2026,
+  "doi": "https://doi.org/10.21203/rs.3.rs-11653970/v1",
+  "pdf": "",
+  "link": "",
+  "featured": false,
+  "published": true,
+  "updatedAt": 1798460569145
  }
 ]
